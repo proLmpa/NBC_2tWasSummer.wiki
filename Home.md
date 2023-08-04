@@ -20,6 +20,14 @@ Welcome to the NBC_2tWasSummer wiki!
 
  - 머지된 브랜치 처리
 >  기능 완성 시 삭제
->  기능 개발 중이면 계속 사용
+>  <br>기능 개발 중이면 계속 사용
+
+ - 머지 후 새 브랜치 생성 과정
+> git checkout dev
+> <br>git branch -d <브랜치명>
+> <br>git pull origin dev
+> <br>git branch <새로 할거>
+> <br>git checkout <새로판브랜치>
+> <br>또 작업하기
 
 * 화이팅
