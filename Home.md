@@ -14,4 +14,12 @@ Welcome to the NBC_2tWasSummer wiki!
 > <br>ex. 버그 수정: hotfix/이슈번호/{짧은 설명}
 > <br>ex. 문서 관리: docs/이슈번호/readme
 
+ - 푸시 전에 정렬
+> 코드 정렬 : Ctrl + Alt + L 
+> <br>안 쓰는 import문 삭제 : Ctrl + Alt(Shift?) + O
+
+ - 머지된 브랜치 처리
+>  기능 완성 시 삭제
+>  기능 개발 중이면 계속 사용
+
 * 화이팅
