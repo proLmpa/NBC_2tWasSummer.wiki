@@ -1,7 +1,9 @@
 Welcome to the NBC_2tWasSummer wiki!
 
- - 코드 작성 시 주의사항
-> 코드 컨벤션 : Mapping 경로 작성 시 단수형이 아니라 복수형
+ - 코드 작성 시 주의사항 (코드 컨벤션)
+>  Mapping 경로 작성 시 단수형이 아니라 복수형
+>  entity table 명은 단수로!
+>  DB 컬럼명은 스네이크 스타일로 (ex. user_id)
 
  - 커밋 메시지 형식
 > [init] 기능 구현 시 필요한 파일 생성 → [init] 회원가입 파일 생성
